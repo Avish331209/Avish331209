@@ -46,7 +46,7 @@
 <table>
   <tr>
     <td align="center" width="35%">
-      <img src="./profile.jpg" width="200" alt="Avishsharan S A">
+      <img src="./WhatsApp Image 2026-11-29 at 8.01.00 PM" width="200" alt="Avishsharan S A">
       <h3>Avishsharan S A</h3>
       <p><b>Aspiring Software Engineer</b></p>
       <p>Java Full Stack Developer</p>
