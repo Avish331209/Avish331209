@@ -178,6 +178,8 @@
 
 <!-- ==================== CONTRIBUTION SNAKE ==================== -->
 
+<!-- ==================== CONTRIBUTION SNAKE ==================== -->
+
 <h2 align="center">🐍 Contribution Journey</h2>
 
 <p align="center">
@@ -185,19 +187,16 @@
        width="100%"
        alt="GitHub Contribution Snake">
 </p>
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/Avish331209/Avish331209/output/github-contribution-grid-snake.svg">
 
-<!--
-Snake animation setup:
-
-Create the file:
-.github/workflows/snake.yml
-
-The workflow generates the snake SVG and publishes it
-to the output branch.
-
-The snake image will appear after the workflow
-runs successfully.
--->
+    <img
+      src="https://raw.githubusercontent.com/Avish331209/Avish331209/output/github-contribution-grid-snake.svg"
+      width="100%"
+      alt="GitHub Contribution Snake">
+  </picture>
+</p>
 
 <br>
 
