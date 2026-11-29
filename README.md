@@ -45,37 +45,35 @@
 
 <table>
   <tr>
-    <td width="65%" valign="middle">
-
-<h3>Hello, World!</h3>
-
-<ul>
-  <li>🎓 Computer Science and Engineering student</li>
-  <li>💻 Aspiring Software Engineer</li>
-  <li>🌱 Currently learning Java Full Stack Development</li>
-  <li>🔭 Building projects and exploring new technologies</li>
-  <li>💡 Interested in software development and problem-solving</li>
-  <li>🤝 Open to collaborating on interesting projects</li>
-</ul>
-
-<p>
-  <i>"Turning ideas into code, and code into solutions."</i>
-</p>
-
+    <td align="center" width="35%">
+      <img src="./profile.jpg" width="200" alt="Avishsharan S A">
+      <h3>Avishsharan S A</h3>
+      <p><b>Aspiring Software Engineer</b></p>
+      <p>Java Full Stack Developer</p>
     </td>
-
-    <td width="35%" align="center" valign="middle">
-
-      <img src="YOUR_ABOUT_IMAGE_URL"
-           width="230"
-           alt="Developer Illustration">
-
+    <td width="65%">
+      <h3>Professional Introduction</h3>
+      <p>
+        Computer Science and Engineering student at Knowledge Institute
+        of Technology with a strong interest in software development
+        and building practical applications.
+      </p>
+      <p><b>🎓 Education</b><br>
+      B.E. Computer Science and Engineering</p>
+      <p><b>💻 Current Focus</b><br>
+      Java Full Stack Development</p>
+      <p><b>🚀 Interests</b><br>
+      Software Development, Problem Solving, and Building Projects</p>
+      <p><b>🌱 Currently</b><br>
+      Expanding technical knowledge and developing hands-on projects.</p>
+      <p><b>🎯 Career Goal</b><br>
+      To grow as a software engineer and contribute to meaningful
+      software solutions.</p>
     </td>
   </tr>
 </table>
 
 <br>
-
 <!-- ==================== TECH STACK ==================== -->
 
 <h2 align="center">💻 Tech Stack & Tools</h2>
@@ -87,42 +85,27 @@
 <table align="center">
   <tr>
     <td align="center" width="50%">
-
-<h3>💡 Languages</h3>
-
-<img src="https://skillicons.dev/icons?i=c,java,js&theme=dark"
-     alt="C, Java, JavaScript">
-
-</td>
-
-<td align="center" width="50%">
-
-<h3>🎨 Frontend Development</h3>
-
-<img src="https://skillicons.dev/icons?i=html,css,bootstrap&theme=dark"
-     alt="HTML, CSS, Bootstrap">
-
-</td>
+      <h3>💡 Languages</h3>
+      <img src="https://skillicons.dev/icons?i=c,java,js&theme=dark"
+           alt="C, Java, JavaScript">
+    </td>
+    <td align="center" width="50%">
+      <h3>🎨 Frontend Development</h3>
+      <img src="https://skillicons.dev/icons?i=html,css,bootstrap&theme=dark"
+           alt="HTML, CSS, Bootstrap">
+    </td>
   </tr>
-
   <tr>
     <td align="center" width="50%">
-
-<h3>⚙️ Backend & Database</h3>
-
-<img src="https://skillicons.dev/icons?i=java,mysql&theme=dark"
-     alt="Java and MySQL">
-
-</td>
-
-<td align="center" width="50%">
-
-<h3>🛠️ Tools & Platforms</h3>
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark"
-     alt="Git, GitHub, VS Code">
-
-</td>
+      <h3>⚙️ Backend & Database</h3>
+      <img src="https://skillicons.dev/icons?i=java,mysql&theme=dark"
+           alt="Java and MySQL">
+    </td>
+    <td align="center" width="50%">
+      <h3>🛠️ Tools & Platforms</h3>
+      <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark"
+           alt="Git, GitHub, VS Code">
+    </td>
   </tr>
 </table>
 
@@ -169,14 +152,12 @@
 <h2 align="center">📈 GitHub Activity</h2>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Avish331209&bg_color=0D1117&color=C9D1D9&line=0088FF&point=00A6FF&area=true&hide_border=true"
+  <img src="https://raw.githubusercontent.com/Avish331209/Avish331209/activity-graph/activity-graph.svg"
        width="100%"
        alt="GitHub Activity Graph">
 </p>
 
 <br>
-
-<!-- ==================== CONTRIBUTION SNAKE ==================== -->
 
 <!-- ==================== CONTRIBUTION SNAKE ==================== -->
 
@@ -186,16 +167,6 @@
   <img src="https://raw.githubusercontent.com/Avish331209/Avish331209/output/github-contribution-grid-snake.svg"
        width="100%"
        alt="GitHub Contribution Snake">
-</p>
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="https://raw.githubusercontent.com/Avish331209/Avish331209/output/github-contribution-grid-snake.svg">
-
-    <img
-      src="https://raw.githubusercontent.com/Avish331209/Avish331209/output/github-contribution-grid-snake.svg"
-      width="100%"
-      alt="GitHub Contribution Snake">
-  </picture>
 </p>
 
 <br>
